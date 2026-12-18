@@ -1,6 +1,6 @@
 # Quality Assessment and Risk of Bias Tool Repository
 
-[View the website] (https://github.com/qarobtoolrepo/QARoBToolRepo/) | [About the authors]((https://github.com/qarobtoolrepo/QARoBToolRepo/)authors.html)
+[View the website](https://github.com/qarobtoolrepo/QARoBToolRepo/) | [About the authors](https://github.com/qarobtoolrepo/QARoBToolRepo/authors.html)
 
 A searchable collection of evidence synthesis assessment tools by Leila Ledbetter and Stephanie Hendren.
 
