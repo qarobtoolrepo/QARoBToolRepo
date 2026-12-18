@@ -6,7 +6,7 @@ Use this guide to find the right file, make a change, and check the result. For 
 
 | I want to… | Edit here | What to do |
 | --- | --- | --- |
-| Update a tool, description, citation, or link | Team’s private Excel workbook | Follow the [review and publishing steps](README.md#review-and-publish-tool-updates). |
+| Update a tool, description, citation, or link | Team’s private Excel workbook | Follow the [review and publishing steps](README.md#part-1-update-the-tool-collection). |
 | Change the homepage wording or section order | [index.html](index.html) | Find the visible text or section and edit it. |
 | Change colors, spacing, fonts, or table layout | [styles.css](styles.css) | Edit the matching style rule. This also styles the author page. |
 | Update author names, biographies, or photos | [authors.html](authors.html) | Edit the matching author section. Photos are embedded image data URLs. |
@@ -66,7 +66,7 @@ Study type choices come from the spreadsheet automatically. Evidence choices are
 
 ### Preview a replacement workbook
 
-Replace `Repository of Quality Assessment and Risk of Bias Tools OSF.xlsx` in your local checkout with an approved workbook using the same filename. Keep **Sheet1** and the headings below. The download includes every tab in the uploaded file. Refresh the local site to check the updates and confirm that the workbook downloads. The published site reads this file directly.
+Replace `Repository of Quality Assessment and Risk of Bias Tools OSF.xlsx` in your local checkout with an approved workbook using the same filename. Keep **Sheet1** and the headings below. The entire uploaded workbook remains publicly accessible even though the website does not offer a download button. Refresh the local site and confirm that the updated tools load. The published site reads this file directly.
 
 ## 4. Understand the small amount of code
 
@@ -108,10 +108,10 @@ Before committing, check the parts you changed:
 
 - Text or design: check desktop and narrow layouts, links, and keyboard access.
 - Directory code: check search, combined filters, sorting, clear filters, expanded details, and no results.
-- Data loading: confirm the approved workbook loads and downloads. Block the workbook request and reload to verify the error message, then unblock it.
+- Data loading: confirm the approved workbook loads. Block the workbook request and reload to verify the error message, then unblock it.
 
 Review the diff and preview website changes before committing to `main`. This repo has no committed automated test suite.
 
 After merging, check the deployment in GitHub **Settings → Pages**, then open [the published website](https://syd-kiwi.github.io/risk-bias-demo/) and verify the change. Workbook and code changes appear after the Pages deployment.
 
-To roll back, revert the change in GitHub or publish the previous approved workbook. Keep the author credits, Duke attribution, collection license, and dependency license.
+To roll back, revert the change in GitHub or publish the previous approved workbook. Keep the author credits, original Duke attribution and shared Virginia Tech and Duke identity, collection license, and dependency license.

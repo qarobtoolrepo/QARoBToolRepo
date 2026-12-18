@@ -1,26 +1,139 @@
 # Quality Assessment and Risk of Bias Tool Repository
 
-[View the website](https://syd-kiwi.github.io/risk-bias-demo/) · [About the authors](https://syd-kiwi.github.io/risk-bias-demo/authors.html)
+[View the website](https://syd-kiwi.github.io/risk-bias-demo/) | [About the authors](https://syd-kiwi.github.io/risk-bias-demo/authors.html)
 
 A searchable collection of assessment tools by Leila Ledbetter and Stephanie Hendren.
 
-## Review and publish tool updates
+This guide explains how librarians can maintain the website.
 
-1. Edit the team’s private Excel workbook in the shared folder. Keep candidate tools and reviewer notes there. Get team approval before adding tools.
-2. Save a public copy named `Repository of Quality Assessment and Risk of Bias Tools OSF.xlsx`. Keep the approved **Sheet1** and its formatting. Review every tab before uploading because visitors can download the whole file. The directory reads only **Sheet1**.
-3. On the repository’s **main** branch, choose **Add file → Upload files**. Upload the approved copy to the top level with the exact filename and choose **Commit directly to the main branch**.
-4. Once the GitHub Pages deployment succeeds under **Actions**, open the website. Check an updated tool and use **Download tool data** to verify the workbook.
+- [Part 1: Update the tool collection](#part-1-update-the-tool-collection). No coding required.
+- [Part 2: Update the website layout](#part-2-update-the-website-layout). Basic website edits.
 
-### Spreadsheet rules
+## Part 1: Update the tool collection
 
-- Keep the tab named **Sheet1** and keep all seven column headings.
-- The website opens in **Spreadsheet order**, which follows the row order in **Sheet1**.
-- Keep each tool’s rows together. Additional study types go below the tool with the name cell blank. Remove the full group of rows when deleting a tool.
-- Use the full address, including `https://`, in **Link to tool**.
+The website gets its tool information from an Excel file. To update the website, simply edit the workbook, get approval, and upload the approved version to GitHub.
 
-If you need to undo a published change, upload the previous approved workbook to **main** using the same filename.
+### Step 1: Download the Excel file from GitHub
 
-For website maintenance and layout changes, see the [Developer README](DEVELOPER_README.md).
+1. Open the [GitHub repository](https://github.com/syd-kiwi/risk-bias-demo).
+2. Select the [Excel file](Repository%20of%20Quality%20Assessment%20and%20Risk%20of%20Bias%20Tools%20OSF.xlsx).
+3. Select **Download raw file** to save it to your computer.
+4. Keep a backup of the original file.
+5. Open the downloaded file in Excel and select the **Sheet1** tab.
+
+You will edit this file on your computer and upload it to GitHub to replace the existing file.
+
+### Step 2: Add, edit, or remove tools
+
+- **Add:** Check for duplicates, insert a new row after an existing tool and its study types, and fill in the existing columns. Check the citation and link.
+- **Edit:** Find the tool and update its information.
+- **Remove:** Delete the tool's entire row and any additional study type rows directly below it, up to the next named tool.
+
+If a tool has multiple study types, add one row per additional study type directly below it. Fill in only the **Study Type/Intended Use** column in those rows.
+
+### Step 3: Review and save
+
+Get team approval, including Leila's approval for new tools, before publishing.
+
+Save the approved Excel Workbook (.xlsx) with this exact filename:
+
+`Repository of Quality Assessment and Risk of Bias Tools OSF.xlsx`
+
+Before uploading, check that:
+
+- The worksheet is named **Sheet1**.
+- All seven column headings are unchanged and in the first row.
+- The existing Excel formatting is preserved.
+- Each tool and its study type rows stay together. Do not sort individual rows separately.
+- Private notes, candidate tools, and unapproved information have been removed from every tab, including hidden tabs. The website no longer has a workbook download button, but the underlying workbook remains publicly accessible because the directory loads it directly.
+
+Close the Excel file after saving it.
+
+### Step 4: Upload the Excel file to GitHub
+
+1. Sign in to GitHub.
+2. Open the [GitHub repository](https://github.com/syd-kiwi/risk-bias-demo).
+3. Make sure you are on the **main** branch.
+4. Select **Add file → Upload files**.
+5. Drag the updated Excel file into the upload area, or select it from your computer. Upload it to the main file list, not a folder.
+6. Make sure the filename matches the existing file exactly. Do not add a date, version number, or `(1)`.
+7. Enter a short description, such as "Add approved assessment tool."
+8. Select **Commit directly to the main branch**, then **Commit changes**.
+
+A commit saves your changes to GitHub. You do not need to edit any code or create a new branch.
+
+If you cannot upload or save the file, contact the repository administrator.
+
+### Step 5: Check the website
+
+1. Open the [Actions tab](https://github.com/syd-kiwi/risk-bias-demo/actions).
+2. Wait for the website update (GitHub Pages deployment) to show a green check mark.
+3. Open the [website](https://syd-kiwi.github.io/risk-bias-demo/) and refresh it.
+4. Search for the updated tool. If you removed a tool, make sure it is gone.
+5. Check its citation, link, and study types.
+6. Open the updated workbook in the GitHub repository to confirm that it contains your approved changes.
+
+**If the changes do not appear:** Check that the upload succeeded, confirm the filename, and refresh the website again.
+
+**To undo an update:** Upload the previous approved workbook using the same filename and follow the same steps.
+
+## Part 2: Update the website layout
+
+The Excel file controls the tool data. The following files control how the website looks and works.
+
+### Which file should I edit?
+
+| What to change | File |
+| --- | --- |
+| Homepage text, titles, and headings | [index.html](index.html) |
+| Colors, fonts, spacing, and table layout | [styles.css](styles.css) |
+| Author names, photos, biographies, and links | [authors.html](authors.html) |
+| Search, filters, sorting logic, and tool details | [app.js](app.js) |
+| How the website reads Excel files | [workbook.js](workbook.js) |
+
+### How to edit a website file
+
+1. Open the file on the **main** branch.
+2. Select the pencil icon (**Edit this file**).
+3. Find the text or setting you want to change.
+4. Edit the text or setting.
+5. Review your changes. To see how a layout change will look on the website, follow the [local preview instructions](DEVELOPER_README.md#2-preview-your-changes). GitHub's file preview does not show the actual website.
+6. After review, select **Commit changes**, enter a brief description, and save to **main**.
+7. Wait for the update in [Actions](https://github.com/syd-kiwi/risk-bias-demo/actions), then check the website on a computer and phone.
+
+### Common changes
+
+**Change a heading:** Open `index.html`. Search for `Browse assessment tools` and replace it with the new heading.
+
+**Change the default tool order:** The website currently opens with **Tool name A–Z** selected. Open `index.html` and search for `id="sort"`. Move the word `selected` to the option you want:
+
+- Spreadsheet order: displays tools in the order they appear in Sheet1.
+- Tool name A–Z: displays tools alphabetically.
+- Tool name Z–A: displays tools in reverse alphabetical order.
+
+The current A–Z default is:
+
+```html
+<select id="sort">
+  <option value="source">Spreadsheet order</option>
+  <option value="az" selected>Tool name A–Z</option>
+  <option value="za">Tool name Z–A</option>
+</select>
+```
+
+**Change the appearance:** Open `styles.css` and search for the following settings:
+
+| Website area | What to search for |
+| --- | --- |
+| Header and title | `header`, `.hero`, `h1` |
+| Page width and spacing | `main`, `nav`, `.hero`, `footer` |
+| Search and filters | `.filters` |
+| Table | `.table-wrap`, `table`, `th`, `td` |
+| Author page | `.author-profile`, `.author-photo`, `.author-bio` |
+
+Keep the existing element IDs, credits, license, and university branding. Ask the website maintainer before changing filters, table columns, or Excel column headings.
+
+For more technical instructions, see the [Developer README](DEVELOPER_README.md).
 
 ## Credits and license
 
