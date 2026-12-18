@@ -1,6 +1,6 @@
 # Quality Assessment and Risk of Bias Tool Repository
 
-[View the website](https://syd-kiwi.github.io/risk-bias-demo/) | [About the authors](https://syd-kiwi.github.io/risk-bias-demo/authors.html)
+[View the website](https://qarobtoolrepo.github.io/QARoBToolRepo/) | [About the authors](https://qarobtoolrepo.github.io/QARoBToolRepo/authors.html)
 
 A searchable collection of assessment tools by Leila Ledbetter and Stephanie Hendren.
 
@@ -15,7 +15,7 @@ The website gets its tool information from an Excel file. To update the website,
 
 ### Step 1: Download the Excel file from GitHub
 
-1. Open the [GitHub repository](https://github.com/syd-kiwi/risk-bias-demo).
+1. Open the [GitHub repository](https://github.com/qarobtoolrepo/QARoBToolRepo).
 2. Select the [Excel file](Repository_of_Quality_Assessment_and_Risk_of_Bias_Tools.xlsx).
 3. Select **Download raw file** to save it to your computer.
 4. Keep a backup of the original file.
@@ -52,7 +52,7 @@ Close the Excel file after saving it.
 ### Step 4: Upload the Excel file to GitHub
 
 1. Sign in to GitHub.
-2. Open the [GitHub repository](https://github.com/syd-kiwi/risk-bias-demo).
+2. Open the [GitHub repository](https://github.com/qarobtoolrepo/QARoBToolRepo).
 3. Make sure you are on the **main** branch.
 4. Select **Add file → Upload files**.
 5. Drag the updated Excel file into the upload area, or select it from your computer. Upload it to the main file list, not a folder.
@@ -66,9 +66,9 @@ If you cannot upload or save the file, contact the repository administrator.
 
 ### Step 5: Check the website
 
-1. Open the [Actions tab](https://github.com/syd-kiwi/risk-bias-demo/actions).
+1. Open the [Actions tab](https://github.com/qarobtoolrepo/QARoBToolRepo/actions).
 2. Wait for the website update (GitHub Pages deployment) to show a green check mark.
-3. Open the [website](https://syd-kiwi.github.io/risk-bias-demo/) and refresh it.
+3. Open the [website](https://qarobtoolrepo.github.io/QARoBToolRepo/) and refresh it.
 4. Search for the updated tool. If you removed a tool, make sure it is gone.
 5. Check its citation, link, and study types.
 6. Open the updated workbook in the GitHub repository to confirm that it contains your approved changes.
@@ -99,7 +99,7 @@ The Excel file controls the tool data. The following files control how the websi
 4. Edit the text or setting.
 5. Review your changes. To see how a layout change will look on the website, follow the [local preview instructions](DEVELOPER_README.md#2-preview-your-changes). GitHub's file preview does not show the actual website.
 6. After review, select **Commit changes**, enter a brief description, and save to **main**.
-7. Wait for the update in [Actions](https://github.com/syd-kiwi/risk-bias-demo/actions), then check the website on a computer and phone.
+7. Wait for the update in [Actions](https://github.com/qarobtoolrepo/QARoBToolRepo/actions), then check the website on a computer and phone.
 
 ### Common changes
 
