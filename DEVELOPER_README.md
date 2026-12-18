@@ -22,8 +22,8 @@ For small text edits, use GitHub: open the file, choose the pencil icon, edit, a
 For layout or code changes, preview locally with Python 3:
 
 ```bash
-git clone https://github.com/syd-kiwi/risk-bias-demo.git
-cd risk-bias-demo
+git clone https://github.com/qarobtoolrepo/QARoBToolRepo.git
+cd QARoBToolRepo
 python3 -m http.server 8000
 ```
 
@@ -98,7 +98,7 @@ A row with a tool name starts a record. A following row with a blank name adds o
 
 ### When reorganizing files
 
-Keep paths relative so the site works under `/risk-bias-demo/`. Update HTML links, script paths, downloads, and JavaScript fetch paths together. Fetch paths are relative to the page, not the script's folder.
+Keep paths relative so the site works under `/QARoBToolRepo/`. Update HTML links, script paths, downloads, and JavaScript fetch paths together. Fetch paths are relative to the page, not the script's folder.
 
 Render spreadsheet content with text nodes or `textContent`, and keep the HTTP/HTTPS link checks.
 
@@ -112,6 +112,6 @@ Before committing, check the parts you changed:
 
 Review the diff and preview website changes before committing to `main`. This repo has no committed automated test suite.
 
-After merging, check the deployment in GitHub **Settings → Pages**, then open [the published website](https://syd-kiwi.github.io/risk-bias-demo/) and verify the change. Workbook and code changes appear after the Pages deployment.
+After merging, check the deployment in GitHub **Settings → Pages**, then open [the published website](https://qarobtoolrepo.github.io/QARoBToolRepo/) and verify the change. Workbook and code changes appear after the Pages deployment.
 
 To roll back, revert the change in GitHub or publish the previous approved workbook. Keep the author credits, original Duke attribution and shared Virginia Tech and Duke identity, collection license, and dependency license.
