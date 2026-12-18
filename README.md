@@ -2,28 +2,30 @@
 
 [View the website](https://syd-kiwi.github.io/risk-bias-demo/) | [About the authors](https://syd-kiwi.github.io/risk-bias-demo/authors.html)
 
-A searchable collection of assessment tools by Leila Ledbetter and Stephanie Hendren.
+A searchable collection of evidence synthesis assessment tools by Leila Ledbetter and Stephanie Hendren.
 
-This guide explains how librarians can maintain the website.
+This guide explains how to maintain the website.
 
 - [Part 1: Update the tool collection](#part-1-update-the-tool-collection). No coding required.
 - [Part 2: Update the website layout](#part-2-update-the-website-layout). Basic website edits.
 
-## Part 1: Update the tool collection
+## Part 1: Update the tool repository
 
-The website gets its tool information from an Excel file. To update the website, simply edit the workbook, get approval, and upload the approved version to GitHub.
+The website gets its tool information from an Excel file. To update the website, simply edit the workbook, get approval, and upload the approved version to GitHub.  To do this:
 
 ### Step 1: Download the Excel file from GitHub
 
 1. Open the [GitHub repository](https://github.com/syd-kiwi/risk-bias-demo).
 2. Select the [Excel file](Repository%20of%20Quality%20Assessment%20and%20Risk%20of%20Bias%20Tools%20OSF.xlsx).
 3. Select **Download raw file** to save it to your computer.
-4. Keep a backup of the original file.
+4. IMPORTANT: Keep a backup of the original file someplace safe. Use naming convention YYYYMMDD_BACKUP_QAROB.
 5. Open the downloaded file in Excel and select the **Sheet1** tab.
 
-You will edit this file on your computer and upload it to GitHub to replace the existing file.
+You will edit this file on your computer and then upload it to GitHub to replace the existing file.
 
 ### Step 2: Add, edit, or remove tools
+
+Get team approval for new tools before adding them to the spreadsheet and publishing.
 
 - **Add:** Check for duplicates, insert a new row after an existing tool and its study types, and fill in the existing columns. Check the citation and link.
 - **Edit:** Find the tool and update its information.
@@ -33,7 +35,7 @@ If a tool has multiple study types, add one row per additional study type direct
 
 ### Step 3: Review and save
 
-Get team approval, including Leila's approval for new tools, before publishing.
+Review entries and edits before .
 
 Save the approved Excel Workbook (.xlsx) with this exact filename:
 
@@ -57,7 +59,7 @@ Close the Excel file after saving it.
 4. Select **Add file → Upload files**.
 5. Drag the updated Excel file into the upload area, or select it from your computer. Upload it to the main file list, not a folder.
 6. Make sure the filename matches the existing file exactly. Do not add a date, version number, or `(1)`.
-7. Enter a short description, such as "Add approved assessment tool."
+7. Enter a short description of the recent edits or additions, such as "Added 3 assessment tools."
 8. Select **Commit directly to the main branch**, then **Commit changes**.
 
 A commit saves your changes to GitHub. You do not need to edit any code or create a new branch.
